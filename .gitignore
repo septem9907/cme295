@@ -1,0 +1,12 @@
+# Course PDFs: large, and Stanford's to distribute, not ours (links are in STUDY_PLAN.md)
+*.pdf
+*:Zone.Identifier
+
+# Python
+.venv/
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Downloaded datasets and models
+data/
