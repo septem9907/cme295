@@ -48,7 +48,7 @@ Writing: short sentences, plain words, every abbreviation expanded on first use.
 **Interfaces (produces), all importable from `cme295`:**
 - `setup(seed: int = 0) -> None`: seeds Python, NumPy and PyTorch; applies the plot style.
 - `COLORS: list[str]`; `heatmap(matrix, xlabels=None, ylabels=None, title="", ax=None, annotate=False, diverging=False) -> Axes`
-- `tiny_stories(max_chars: int = 2_000_000) -> str`; `story_tokenizer(vocab_size: int = 1024) -> tokenizers.Tokenizer` with special tokens `[PAD] [BOS] [EOS] [MASK] [UNK]` as ids 0-4.
+- `tiny_stories(max_chars: int = 2_000_000) -> list[str]` (one string per story); `story_tokenizer(vocab_size: int = 1024) -> tokenizers.Tokenizer` with special tokens `[PAD] [BOS] [EOS] [MASK] [UNK]` as ids 0-4.
 - `load_chat_model(name: str = "HuggingFaceTB/SmolLM2-135M-Instruct") -> tuple[tokenizer, model]`; `chat(tokenizer, model, messages, max_new_tokens=100, temperature=0.0) -> str` where `messages` is a string or a list of role/content dicts.
 - `GPTConfig(vocab_size, d_model=128, n_layers=4, n_heads=4, n_kv_heads=2, max_len=256, causal=True)`; `GPT(config)`; `GPT.forward(ids, cache=None) -> logits` (B, T, V); `GPT.new_cache() -> list`; `GPT.generate(ids, max_new_tokens, temperature=1.0, top_k=None, eos_id=None) -> ids`. Pre-norm RMSNorm, RoPE, grouped-query attention, SwiGLU, tied embeddings.
 

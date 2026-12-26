@@ -1,0 +1,41 @@
+[project]
+name = "cme295"
+version = "0.1.0"
+description = "Worked-example notebooks for Stanford CME 295: Transformers and Large Language Models"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "huggingface-hub",
+    "ipykernel",
+    "ipywidgets",
+    "jupyterlab",
+    "matplotlib",
+    "nbclient",
+    "nbformat",
+    "numpy",
+    "tokenizers",
+    "torch",
+    "transformers",
+]
+
+[dependency-groups]
+dev = ["jupytext", "pytest"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cme295"]
+
+# CPU-only PyTorch: this course needs no GPU, and the CUDA build is several GB.
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
