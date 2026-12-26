@@ -10,7 +10,7 @@ Assumed background: calculus, linear algebra, basic machine learning, Python.
 
 ## Goals
 
-- A week-by-week study plan covering all nine lectures and both published exams.
+- A week-by-week study plan covering all nine lectures, with two weeks for small projects.
 - Two worked-example notebooks per lecture (18), covering every topic on the
   Fall 2026 syllabus, each linked to its slides and video.
 - Every notebook runs from top to bottom on the learner's laptop.
@@ -18,6 +18,8 @@ Assumed background: calculus, linear algebra, basic machine learning, Python.
 
 ## Non-goals
 
+- Exam preparation. The learner's goal is to understand Transformers and LLMs; the
+  published exams are an optional self-check, not part of the schedule.
 - Fill-in-the-blank exercises, assert cells, auto-grading.
 - GPU training, paid APIs, or state-of-the-art results.
 - Replacing the lectures: the videos stay part of each week.
@@ -48,7 +50,7 @@ concrete "Change it" suggestions: what to edit and what to look for.
 
 ## Decisions made by the builder
 
-- Pace: one lecture per week plus two exam weeks, 11 weeks in total.
+- Pace: one lecture per week plus two project weeks, 11 weeks in total.
 - Notebooks are committed with their outputs, so results can be compared with a rerun.
 - Course PDFs stay on disk but out of git; the study plan links to the originals.
-- A short quiz with folded answers closes each lecture's second notebook.
+- A short "Check your understanding" with folded answers closes each lecture's second notebook.

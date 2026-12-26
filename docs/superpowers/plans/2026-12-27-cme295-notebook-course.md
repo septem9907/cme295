@@ -27,7 +27,8 @@
 2. **Setup cell:** imports, then `setup()`.
 3. **Sections**, each in this order: the idea in plain words, with a tiny example small enough to follow by hand; the formula in LaTeX with every symbol defined; code implementing exactly that formula; an experiment (plot or printed table) and what to notice; **Change it**, two or three specific edits (variable, new value) and what to look for.
 4. **Recap:** at most six bullets. **Further reading:** the papers cited on the slides, with arXiv links only when certain.
-5. The second notebook of each lecture ends with a **Quiz**: five questions in the style of the course exams, answers folded in `<details>`.
+5. The second notebook of each lecture ends with **Check your understanding**: five questions about why things work and what to choose in a real project (not exam practice), answers folded in `<details>`.
+6. Each notebook has an **In practice** note where it fits best: when a person building with LLMs meets this idea, and what decision it informs.
 
 Writing: short sentences, plain words, every abbreviation expanded on first use. Code: short cells (about 25 lines at most), tensor shapes in comments, clear names. Use the teddy bear examples from the course where they fit.
 
@@ -108,7 +109,7 @@ Each task creates two notebooks and is finished when both run cleanly from a fre
 
 **Files:** Create `STUDY_PLAN.md`, `README.md`
 
-- [ ] `STUDY_PLAN.md`: 11 weeks (lectures 1-4, midterm week, lectures 5-8, final week, lecture 9), each with video, slides, notebooks, time split and an outcome to be able to explain; tables mapping every exam question to the notebook section to revisit
+- [ ] `STUDY_PLAN.md`: 11 weeks (lectures 1-4, project week, lectures 5-9, project week), each with video, slides, notebooks, time split and an outcome to be able to explain; project ideas that use only this repo; the published exams as an optional self-check in an appendix
 - [ ] `README.md`: how to install, open and rerun notebooks; layout
 - [ ] Every link returns HTTP 200; commit
 
