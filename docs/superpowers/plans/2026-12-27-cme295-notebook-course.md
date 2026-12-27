@@ -61,9 +61,9 @@ Writing: short sentences, plain words, every abbreviation expanded on first use.
 - `test_story_tokenizer_roundtrip`: decode(encode(text)) equals text; special ids are 0-4.
 - `test_setup_is_reproducible`: same seed, same random tensor.
 
-- [ ] Write tests, see them fail, implement, see them pass
-- [ ] `uv run python scripts/run_notebooks.py --help` works; options: paths, `--jobs` (default 3), `--write` (save outputs)
-- [ ] Commit
+- [x] Write tests, see them fail, implement, see them pass
+- [x] `uv run python scripts/run_notebooks.py --help` works; options: paths, `--jobs` (default 3), `--write` (save outputs)
+- [x] Commit
 
 ### Tasks 2-10: One lecture each
 
@@ -109,12 +109,12 @@ Each task creates two notebooks and is finished when both run cleanly from a fre
 
 **Files:** Create `STUDY_PLAN.md`, `README.md`
 
-- [ ] `STUDY_PLAN.md`: 11 weeks (lectures 1-4, project week, lectures 5-9, project week), each with video, slides, notebooks, time split and an outcome to be able to explain; project ideas that use only this repo; the published exams as an optional self-check in an appendix
-- [ ] `README.md`: how to install, open and rerun notebooks; layout
-- [ ] Every link returns HTTP 200; commit
+- [x] `STUDY_PLAN.md`: 11 weeks (lectures 1-4, project week, lectures 5-9, project week), each with video, slides, notebooks, time split and an outcome to be able to explain; project ideas that use only this repo; the published exams as an optional self-check in an appendix
+- [x] `README.md`: how to install, open and rerun notebooks; layout
+- [x] Every link returns HTTP 200; commit
 
 ### Task 12: Full check
 
-- [ ] Fresh reviewer per lecture compares formulas, claims and code with the slides; problems fixed
-- [ ] Clone into an empty directory, `uv sync --frozen`, run the tests and all 18 notebooks: zero errors, each within the time limit
-- [ ] Commit
+- [x] Fresh reviewer per lecture compares formulas, claims and code with the slides; problems fixed
+- [x] Clone into an empty directory, `uv sync --frozen`, run the tests and all 18 notebooks: zero errors, each within the time limit
+- [x] Commit

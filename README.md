@@ -24,6 +24,9 @@ In VS Code, open a notebook and pick the `.venv` kernel instead.
 No GPU or API key is needed. Notebooks that use a real model or dataset download it the
 first time (about 2.5 GB for the whole course, kept in `~/.cache/huggingface`).
 
+Run from top to bottom, a notebook takes between 15 seconds and about 4 minutes on a laptop without a
+GPU, and uses up to 4 GB of memory. Shut down a notebook's kernel before you open the next one.
+
 ## How to use a notebook
 
 1. Run the cells from top to bottom. The outputs already saved in the notebook show what to expect.
