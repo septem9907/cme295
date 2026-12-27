@@ -3,16 +3,16 @@
 **Goal:** understand how Transformers and LLMs work, well enough to choose, adapt, build with
 and evaluate them in real projects.
 
-**Pace:** 11 weeks, about 5 hours a week: nine lecture weeks and two project weeks. Nothing
+**Pace:** 11 weeks, about 5 to 6 hours a week: nine lecture weeks and two project weeks. Nothing
 depends on the calendar, so go faster or slower as you like.
 
 ## How each lecture week works
 
 | Step | Time | What to do |
 |---|---|---|
-| 1. Notebook A | 1 h | Run it cell by cell. Guess each result before you run the cell. |
+| 1. Notebook A | 1 h 15 min | Run it cell by cell. Guess each result before you run the cell. |
 | 2. Video | 1 h 45 min | Watch at your own speed. Having run the code, you will recognise most of it. |
-| 3. Notebook B | 1 h | Same as step 1. |
+| 3. Notebook B | 1 h 15 min | Same as step 1. |
 | 4. Change it | 45 min | Pick at least three "Change it" edits across the two notebooks. |
 | 5. Explain it | 30 min | Answer "Check your understanding", then explain the week's question (below) aloud or in writing, without notes. |
 
